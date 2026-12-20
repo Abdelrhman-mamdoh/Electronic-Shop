@@ -1,0 +1,102 @@
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 12s linear infinite;
+  font-family: fantasy;
+}
+
+.marquee-wrapper:hover .animate-marquee {
+  animation-play-state: paused;
+}
+.animate-marquee-ltr {
+  animation: marquee-ltr 5s linear infinite;
+}
+body {
+  min-height: 100vh;
+}
+
+#cartsMenu_products {
+  scrollbar-width: thin;
+  scrollbar-color: #60a5fa #070b14;
+}
+
+#cartsMenu_products::-webkit-scrollbar {
+  width: 8px;
+}
+
+#cartsMenu_products::-webkit-scrollbar-track {
+  background: #070b14;
+  border-radius: 999px;
+}
+
+#cartsMenu_products::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #a78bfa, #22d3ee);
+  border-radius: 999px;
+  border: 1px solid #0f172a;
+}
+
+
+.black-ops-one-regular {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lobster-two-bold-italic {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+
+.bitcount-grid-double {
+  font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+.climate-crisis {
+  font-family: "Climate Crisis", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "YEAR" 1979;
+}
+
+.playfair-display {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bbh-bogle-regular {
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.luckiest-guy-regular {
+  font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
